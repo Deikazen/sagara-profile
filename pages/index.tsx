@@ -137,15 +137,15 @@ const Home = () => {
           </aside>
         </section>
         <LineDivider />
-        {/* Our Projects */}
-        <section className="flex flex-col gap-16 items-center">
+        {/* Our Projects */} 
+        {/* <section className="flex flex-col gap-16 items-center">
           <div
             className="text-center sm:w-10/12 md:w-8/12 lg:w-6/12"
             data-aos="zoom-in-up"
           >
             <SectionSentence
-              title="We have completed many amazing projects that you will not believe"
-              badge="PROJECTS"
+              title="Innovative Underwater Robotics Built for High-Precision Missions"
+              badge="ROV DEVELOPMENT"
             />
           </div>
           <div className="w-full grid grid-cols-1 gap-10 sm:grid-cols-2 sm:gap-5">
@@ -153,6 +153,7 @@ const Home = () => {
               <ProjectCard
                 title="The Desktop App Landing Page"
                 description="A landing page for desktop app"
+                image="/images/github-logo.svg"
               />
             </div>
             <div data-aos="flip-right">
@@ -163,9 +164,9 @@ const Home = () => {
               />
             </div>
           </div>
-        </section>
+        </section> */}
         {/* Prices */}
-        <section className="flex flex-col gap-16 items-center">
+        {/* <section className="flex flex-col gap-16 items-center">
           <div
             className="text-center sm:w-10/12 md:w-8/12 lg:w-6/12"
             data-aos="zoom-in-up"
@@ -213,18 +214,18 @@ const Home = () => {
               />
             </div>
           </div>
-        </section>
+        </section> */}
         {/* Testimonial */}
         <section className="flex flex-col gap-16 items-center">
           <div className="text-center sm:w-10/12 md:w-8/12 lg:w-6/12" data-aos="zoom-in-up">
             <SectionSentence
-              title="What do our clients say that we never let down?"
-              badge="TESTIMONIAL"
+              title="Help Us Grow: Share Your Feedback & Thoughts with Sagara ROV"
+              badge="FEEDBACK & SUGGESTIONS"
             />
           </div>
-          <div className="w-full" data-aos="fade-up">
+          {/* <div className="w-full" data-aos="fade-up">
             <TestimonialList />
-          </div>
+          </div> */}
         </section>
       </PageTemplate>
     </>

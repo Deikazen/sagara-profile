@@ -15,9 +15,9 @@ const Quote = () => {
           <aside className="w-full sm:w-10/12 md:w-8/12 grid grid-cols-1 place-items-center gap-12 lg:w-full lg:place-items-start" data-aos="fade-down-right">
             <div className="text-center lg:text-left">
               <PageSentence
-                title="Tell us about your problem and how we can help"
-                description="We are happy to help you, tell us what is the problem with your company, and we are ready to answer these problems. It usually takes a few minutes for us to respond."
-                badge="SEND QUOTE"
+                title="Help Us Grow: Share Your Feedback & Thoughts with Sagara ROV"
+                description="Kami selalu berkomitmen pada pengembangan teknis yang berkelanjutan. Masukan, saran teknis, maupun pertanyaan dari juri, praktisi, dan pengunjung sangat berharga bagi penyempurnaan wahana ROV Sagara di Kontes Kapal Indonesia."
+                badge="SEND FEEDBACK"
               />
             </div>
             <div className="w-fit">
@@ -36,18 +36,18 @@ const Quote = () => {
                 <InputGroup label="Email" />
               </div>
               <div className="grid grid-cols-2 gap-4">
-                <InputGroup label="Company" />
-                <SelectGroup
+                {/* <InputGroup label="Company / Institution" /> */}
+                {/* <SelectGroup
                   label="Company Size"
                   options={[
                     { label: 'Small', value: 'small' },
                     { label: 'Medium', value: 'medium' },
                     { label: 'Large', value: 'large' },
                   ]}
-                />
+                /> */}
               </div>
-              <TextAreaGroup label="Tell Us Your Problem" />
-              <Button value="Send Quote" />
+              <TextAreaGroup label="Tell Us Your Feedback" />
+              <Button value="Send Feedback" />
             </div>
           </aside>
         </section>
