@@ -11,10 +11,10 @@ const CallOut = () => {
         <div className="text-center sm:w-8/12 md:w-10/12 lg:w-full lg:text-left">
           <SectionSentence title="Help Us Grow: Share Your Feedback & Thoughts with Sagara ROV" />
         </div>
-        {/* <div className="flex flex-col gap-5 w-full sm:w-fit sm:flex-row lg:w-full lg:justify-end">
+        <div className="flex flex-col gap-5 w-full sm:w-fit sm:flex-row lg:w-full lg:justify-end">
           <ButtonLink value="Send FeedBack" href="/quote" />
-          <ButtonLink value="Ask Us" color="white" style="light" href="/faq" />
-        </div> */}
+          {/* <ButtonLink value="Ask Us" color="white" style="light" href="/faq" /> */}
+        </div>
       </section>
       <LineDivider />
     </>
