@@ -16,12 +16,12 @@ const Footer = () => {
                 textStyle="SectionParagraph"
               />
               <Text
-                value={`Design By Collosal LLC`}
+                value={`Design By Sagara`}
                 textStyle="SectionParagraph"
               />
             </div>
           </div>
-          <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:gap-16 xl:gap-20">
+          {/* <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:gap-16 xl:gap-20">
             <div className="space-y-5">
               <Text value="SERVICES" textStyle="FooterLinkGroupTitle" />
               <div className="space-y-[10px]">
@@ -60,7 +60,7 @@ const Footer = () => {
                 <NavLink value="Sitemap" href="/sitemap" />
               </div>
             </div>
-          </div>
+          </div> */}
         </div>
       </footer>
     </>
