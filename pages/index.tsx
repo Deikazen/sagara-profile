@@ -67,22 +67,27 @@ const Home = () => {
         <LogoList />
         {/* How We Work */}
         <section className="grid grid-cols-1 gap-6 sm:gap-8 place-items-center lg:grid-cols-2">
-          <aside className="w-full h-[400px] relative" data-aos="fade-right">
-            <Image
-              src={'/images/how-we-work-illustration.svg'}
-              layout="fill"
-              objectFit="fill"
-              alt="Structured plan"
-            />
-          </aside>
+          <aside 
+  className="relative w-full h-[280px] sm:h-[350px] lg:h-[450px] flex items-center justify-center p-2 sm:p-4 overflow-hidden" 
+  data-aos="fade-right"
+>
+  <Image
+    src="/images/rov-rbg-removebg-preview.png"
+    layout="fill"
+    objectFit="contain"
+    className="scale-110 sm:scale-105 lg:scale-100 transition-transform duration-300 drop-shadow-2xl"
+    alt="ROV Sagara"
+    priority
+  />
+</aside>
           <aside
             className="text-center sm:w-10/12 lg:text-left lg:w-full"
             data-aos="fade-left"
           >
             <SectionSentence
-              title="Everything is well planned, well designed and developed wholeheartedly"
-              paragraph="Careful planning makes us confident, developed with best practices so that the project can be maintained. We always test projects before they are shipped."
-              badge="HOW WE WORK"
+              title="Systematic Planning, Hydrodynamic Precision, and Wholehearted Execution"
+              paragraph="Setiap tahapan pengembangan ROV Sagara diawali dengan kalkulasi mekanika cairan, simulasi kestabilan, dan pembuatan prototipe berbasis standar keteknikan. Kami menguji wahana secara menyeluruh sebelum diterjunkan ke arena kompetisi."
+              badge="OUR METHODOLOGY"
             />
           </aside>
         </section>
@@ -91,9 +96,9 @@ const Home = () => {
           <aside className="text-center sm:w-10/12 lg:text-left lg:w-full">
             <div className="space-y-12" data-aos="fade-right">
               <SectionSentence
-                title="We're a team of designers, engineers and analysts"
-                paragraph="Our team consists of many creative people. We are committed to maintaining quality work as well as speed. These creative people work together to create maximum work results."
-                badge="OUR TEAM"
+                title="Multidisciplinary Engineers & Underwater Robotics Enthusiasts"
+                paragraph="Tim Sagara terdiri dari mahasiswa lintas disiplin yang berkolaborasi dalam divisi Mekanik, Elektrikal, Software/Computer Vision, serta Operasional untuk menghasilkan wahana ROV yang tangguh dan andal."
+                badge="MEET THE TEAM"
               />
               <ButtonLink
                 value="See Our Teams"
@@ -104,16 +109,31 @@ const Home = () => {
               />
             </div>
           </aside>
+          
+          {/* BAGIAN GAMBAR YANG DIUBAH */}
           <aside
-            className="w-full h-[400px] relative sm:w-8/12 lg:w-full"
+            className="w-full relative sm:w-8/12 lg:w-full h-[400px] lg:h-[500px]"
             data-aos="fade-left"
           >
-            <Image
-              src={'/images/team-illustration.svg'}
-              layout="fill"
-              objectFit="fill"
-              alt="Code editor and UI Editing popup"
-            />
+            {/* Tampil hanya di Mobile, sembunyi di Desktop (lg) */}
+            <div className="block lg:hidden w-full h-full relative">
+              <Image
+                src="/images/photo-collage.mobile.png"
+                layout="fill"
+                objectFit="contain"
+                alt="Code editor and UI Editing popup mobile"
+              />
+            </div>
+
+            {/* Tampil hanya di Desktop (lg), sembunyi di Mobile */}
+            <div className="hidden lg:block w-full h-full relative">
+              <Image
+                src="/images/photo-collage.desktop.png"
+                layout="fill"
+                objectFit="contain"
+                alt="Code editor and UI Editing popup desktop"
+              />
+            </div>
           </aside>
         </section>
         <LineDivider />
