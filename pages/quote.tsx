@@ -21,12 +21,12 @@ const Quote = () => {
               />
             </div>
             <div className="w-fit">
-              <ButtonLink
+              {/* <ButtonLink
                 value="Ask Us"
                 href="/faq"
                 color="white"
                 style="light"
-              />
+              /> */}
             </div>
           </aside>
           <aside className="w-full sm:w-10/12 md:w-8/12 lg:w-full lg:flex lg:justify-end" data-aos="fade-up-left">
