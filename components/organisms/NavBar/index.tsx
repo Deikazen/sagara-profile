@@ -77,13 +77,13 @@ const NavBar = () => {
               <div
                 className={`${isOpen ? '' : 'hidden '}lg:block mt-5 lg:mt-0`}
               >
-                <ButtonLink
+                {/* <ButtonLink
                   value="Contact"
                   style="light"
                   color="white"
                   size="small"
                   href="/contact"
-                />
+                /> */}
               </div>
             </div>
           </div>
