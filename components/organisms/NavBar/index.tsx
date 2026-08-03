@@ -32,19 +32,21 @@ const NavBar = () => {
   }, [isOpen])
   return (
     <>
-      <nav
-        className={`pt-8 w-full top-0 left-0 z-30 ${
-          isScrolled ? 'fixed' : 'absolute'
-        }`}
-      >
+       <nav
+      className={`w-full top-0 left-0 z-30 transition-all duration-300 ${
+        isScrolled ? 'fixed pt-2' : 'absolute pt-8'
+      }`}
+    >
         <Container>
-          <div
-            className={`${
-              browserName == 'Firefox' ? 'bg-gray-900' : 'bg-light'
-            } px-6 py-4 w-full rounded-md backdrop-blur-3xl ${
-              isScrolled || isOpen ? '' : 'lg:bg-transparent lg:px-0'
-            }`}
-          >
+           <div
+      className={`${
+        browserName == 'Firefox' ? 'bg-gray-900' : 'bg-light'
+      } px-6 w-full rounded-md backdrop-blur-3xl transition-all duration-300 ${
+        isScrolled ? 'py-2' : 'py-4'
+      } ${
+        isScrolled || isOpen ? '' : 'lg:bg-transparent lg:px-0'
+      }`}
+    >
             <div className="flex flex-col lg:flex-row w-full place-content-between lg:place-items-center">
               <div className="w-full flex flex-row place-content-between place-items-center lg:w-fit">
                 <NavBrand />
