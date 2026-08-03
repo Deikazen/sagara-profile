@@ -216,17 +216,18 @@ const Home = () => {
           </div>
         </section> */}
         {/* Testimonial */}
-        <section className="flex flex-col gap-16 items-center">
-          <div className="text-center sm:w-10/12 md:w-8/12 lg:w-6/12" data-aos="zoom-in-up">
+        {/* <section className="flex flex-col gap-16 items-center"> */}
+          {/* <div className="text-center sm:w-10/12 md:w-8/12 lg:w-6/12" data-aos="zoom-in-up">
             <SectionSentence
               title="Help Us Grow: Share Your Feedback & Thoughts with Sagara ROV"
               badge="FEEDBACK & SUGGESTIONS"
             />
-          </div>
+          </div> */}
           {/* <div className="w-full" data-aos="fade-up">
             <TestimonialList />
           </div> */}
-        </section>
+        {/* </section> */}
+
       </PageTemplate>
     </>
   )
