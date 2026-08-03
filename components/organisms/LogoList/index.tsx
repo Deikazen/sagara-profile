@@ -8,7 +8,7 @@ const LogoList = () => {
       <section className="py-8 m-0 flex flex-row flex-wrap place-items-center justify-around gap-4 md:gap-0 border-y border-borderLight" data-aos='fade-left'>
         <div className="">
           <Image
-            src={'/images/nvidia-logo-svgrepo-com.svg'}
+            src={'/images/nvidia-mono.svg'}
             width={350}
             height="100"
             alt="nvidia logo"
@@ -16,10 +16,10 @@ const LogoList = () => {
         </div>
         <div className="">
           <Image
-            src={'/images/blueos-banner.svg'}
+            src={'/images/docker-mono.svg'}
             width={250}
             height="100 "
-            alt="Blue Os Logo"
+            alt="docker logo"
           />
         </div>
         <div className="">
@@ -27,17 +27,17 @@ const LogoList = () => {
             src={'/images/pixhawk.svg'}
             width={250}
             height="100"
-            alt="google logo"
+            alt="pixhawk logo"
           />
         </div>
-        <div className="">
+        {/* <div className="">
           <Image
             src={'/images/cockpit-banner.png'}
             width={250}
             height="70"
             alt="microsoft logo"
           />
-        </div>
+        </div> */}
         {/* <div className="">
           <Image
             src={'/images/docker2.png'}
