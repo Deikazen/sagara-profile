@@ -13,11 +13,17 @@ import {
   FiMonitor,
   FiRefreshCcw,
   FiSmartphone,
+  FiFramer
 } from 'react-icons/fi'
 import SmallCardIcon from 'components/molecules/Card/SmallCardIcon'
 import CardListIcon from 'components/molecules/Card/CardListIcon'
 import TextArrowLink from 'components/molecules/TextArrowLink'
 import IconListItem from 'components/molecules/IconListItem'
+import { GiRobotGrab, GiMovementSensor } from "react-icons/gi";
+import { FaLaptop, FaWater } from "react-icons/fa";
+import { FaObjectUngroup } from "react-icons/fa6";
+import { PiFanBold } from "react-icons/pi";
+import { AiOutlineSafety } from "react-icons/ai";
 const Services = () => {
   return (
     <>
@@ -25,8 +31,9 @@ const Services = () => {
         <section className="grid place-items-center" data-aos="zoom-in-up">
           <div className="text-center sm:w-10/12 md:w-8/12 lg:w-6/12">
             <PageSentence
-              badge="SERVICES"
-              title="We are here to help solve your company's problems"
+              badge="OUR CAPABILITIES"
+              title="Empowering Underwater Exploration with Precision ROV Engineering"
+              
             />
           </div>
         </section>
@@ -45,25 +52,25 @@ const Services = () => {
           <aside className="grid gap-12 place-items-center" data-aos="fade-up-left">
             <div className="sm:w-10/12 md:w-8/12 lg:w-full text-center lg:text-left">
               <SectionSentence
-                badge="UI DESIGN"
-                title="Don't let your idea get caught by others, design a prototype for your idea"
-                paragraph="Delegate your ideas as quickly as possible, create beautiful designs and vivid prototypes."
+                badge="HARDWARE & DESIGN"
+                title="Engineered for Resilience in Extreme Underwater Environments"
+                paragraph="Kami merancang konstruksi mekanik yang aerodinamis/hidrodinamonis, sistem enclosure tahan tekanan tinggi, serta distribusi bobot agar wahana tetap stabil saat berhadapan dengan arus bawah laut."
               />
             </div>
             <div className="grid gap-6 w-full place-items-end md:w-8/12 lg:w-full">
               <aside className="w-full grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <SmallCardIcon
-                  title="Beautiful Design"
-                  description="Create a modern design for your idea."
-                  icon={<FiLayout />}
+                  title="Hydrodynamic Frame Design"
+                  description="Chassis yang dirancang khusus untuk meminimalkan hambatan air dan memaksimalkan kelincahan maneuver."
+                  icon={<FiFramer />}
                 />
                 <SmallCardIcon
-                  title="Prototype"
-                  description="Create vivid prototypes for your designs."
-                  icon={<FiLayout />}
+                  title="Robotic Payload Integration"
+                  description="Penambahan mekanisme lengan mekanik/penjepit (gripper) untuk misi pengambilan sampel bawah air."
+                  icon={<GiRobotGrab />}
                 />
               </aside>
-              <TextArrowLink label="Service Detail" href="/service/detail" />
+              <TextArrowLink label="Hardware Specification" href="/service/detail" />
             </div>
           </aside>
         </section>
@@ -71,24 +78,30 @@ const Services = () => {
           <aside className="grid gap-12 place-items-center" data-aos="fade-up-right">
             <div className="sm:w-10/12 md:w-8/12 lg:w-full text-center lg:text-left">
               <SectionSentence
-                badge="DEVELOPMENT"
-                title="Create solutions to repetitive problems, design applications and access anywhere!"
-                paragraph="Just tell us your repetitive problem or the primitive method used today, and we will create a digital solution."
+                badge="CONTROL & SOFTWARE"
+                title="Real-Time Telemetry, Navigation, and Precise Control Systems"
+                paragraph="Arsitektur perangkat lunak terintegrasi yang menghubungkan Ground Control Station (GCS) di permukaan dengan unit ROV melalui komunikasi kabel tether berkecepatan tinggi."
               />
             </div>
             <div className="grid gap-6 w-full place-items-end md:w-8/12 lg:w-full">
               <aside className="w-full grid grid-cols-1 gap-5">
-                <CardListIcon
-                  icon={<FiSmartphone />}
-                  title="Mobile App Development"
+                <SmallCardIcon
+                  icon={<FaLaptop />}
+                  title="GCS Navigation & Real-Time Telemetry"
+                  description='Dashboard monitoring kedalaman, orientasi (heading), dan status daya secara live.'
                 />
-                <CardListIcon
-                  icon={<FiMonitor />}
-                  title="Desktop App Development"
+                <SmallCardIcon
+                  icon={<FaObjectUngroup />}
+                  title="Computer Vision & Object Detection"
+                  description="Sistem pemrosesan citra berbasis machine learning untuk mendeteksi target/rintangan bawah air."
                 />
-                <CardListIcon icon={<FiGlobe />} title="Web Development" />
+                <SmallCardIcon 
+                icon={<FiGlobe />} 
+                title="High-Speed Tether Protocol"
+                description='Jalur komunikasi data latensi rendah untuk kontrol wahana yang responsif.'
+                 />
               </aside>
-              <TextArrowLink label="Service Detail" href="/service/detail" />
+              <TextArrowLink label="Software Architecture" href="/service/detail" />
             </div>
           </aside>
           <aside className="w-full sm:w-10/12 md:w-8/12 lg:w-full" data-aos="fade-up-left">
@@ -116,19 +129,19 @@ const Services = () => {
           <aside className="grid gap-12 place-items-center" data-aos="fade-up-left">
             <div className="sm:w-10/12 md:w-8/12 lg:w-full text-center lg:text-left">
               <SectionSentence
-                badge="MAINTENANCE"
-                title="Think of your server as your own child, taking care of it every day"
-                paragraph="We will back up your servers every day, clean them every week, upgrade them when there is an update."
+                badge="OPERATIONS & SAFETY"
+                title="Reliable Maintenance and Mission-Critical Testing Standards"
+                paragraph="Penerapan protokol pre-flight yang ketat, kalibrasi sensor berkala, dan uji kedap air (waterproof check) untuk memastikan keandalan 100% wahana di area kompetisi."
               />
             </div>
             <div className="grid gap-6 w-full place-items-end md:w-8/12 lg:w-full">
               <aside className="grid grid-cols-1 sm:grid-cols-2 gap-5 w-full">
-                <IconListItem icon={<FiDownload />} value='Back up every day' />
-                <IconListItem icon={<FiArrowUp />} value='Upgrade' />
-                <IconListItem icon={<FiRefreshCcw />} value='Cleaning every week' />
-                <IconListItem icon={<FiCheckCircle />} value='Fixing Error' />
+                <IconListItem icon={<FaWater />} value='Waterproof Hull Testing' />
+                <IconListItem icon={<PiFanBold />} value='Thruster & ESC Diagnostics' />
+                <IconListItem icon={<GiMovementSensor />} value='Sensor Calibration' />
+                <IconListItem icon={<AiOutlineSafety />} value='Power Safety Systems' />
               </aside>
-              <TextArrowLink label="Service Detail" href="/service/detail" />
+              <TextArrowLink label="Safety Protocol" href="/service/detail" />
             </div>
           </aside>
         </section>
