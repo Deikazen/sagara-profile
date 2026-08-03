@@ -11,6 +11,8 @@ import PageTemplate from 'components/templates/PageTemplate'
 import Image from 'next/image'
 import React from 'react'
 import { FiFigma, FiCode, FiBox } from 'react-icons/fi'
+import { RiAiGenerate3dFill } from "react-icons/ri";
+import { TbSubmarine } from "react-icons/tb";
 const Home = () => {
   return (
     <>
@@ -22,13 +24,13 @@ const Home = () => {
         >
           <div className="w-10/12 md:w-8/12 text-center">
             <PageSentence
-              title="We Design. We Develop. We Ship. In The Same Day."
-              description="We are committed to not making clients wait. We will deliver the work as quickly as possible. Even on the same day. Even so, we do not reduce the quality of our work."
-              badge="CLIENT-DEVELOPMENT-DRIVEN"
+              title="We Build. We Develop. We Dive. In The Same Day."
+              description="We are committed to fast, high-precision engineering. Our team streamlines development to build, test, and deploy ROV systems on the exact same day, maintaining top-tier standards at every step."
+              badge="ROV Under Water"
             />
           </div>
           <div className="flex flex-col gap-6 sm:flex-row w-full sm:w-fit">
-            <ButtonLink value="Send Quote" href="/quote" />
+            <ButtonLink value="3D Modeling" href="/quote" />
             <ButtonLink
               value="Learn More"
               color="white"
@@ -41,23 +43,23 @@ const Home = () => {
         <section className="grid grid-cols-1 gap-5 md:grid-cols-3 mb-16">
           <div data-aos="fade-up">
             <FeatureCard
-              title="Design"
-              description="The project interface will be designed first, our favorite tool is Figma."
-              icon={<FiFigma />}
+              title="Build / Design"
+              description="Designing 3D CAD frames, hydrodynamic hulls, and high-efficiency thruster layouts."
+              icon={<RiAiGenerate3dFill />}
             />
           </div>
           <div data-aos="fade-up">
             <FeatureCard
               title="Develop"
-              description="Transform design and write business logic here. Choose the technology you want."
+              description="Writing custom control software, sensor fusion logic, and computer vision processing."
               icon={<FiCode />}
             />
           </div>
           <div data-aos="fade-up">
             <FeatureCard
-              title="Ship"
-              description="After the work is complete, we will send the project and all its assets to you."
-              icon={<FiBox />}
+              title="Dive"
+              description="Conducting pool and subsea trials to test real-world buoyancy, maneuverability, and stability."
+              icon={<TbSubmarine />}
             />
           </div>
         </section>
