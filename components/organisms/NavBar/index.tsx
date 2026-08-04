@@ -63,7 +63,7 @@ const NavBar = () => {
               <div
                 className={`${
                   isOpen ? '' : 'hidden '
-                }space-y-5 mt-4 lg:mt-0 lg:space-y-0 lg:space-x-16 lg:flex lg:place-items-center`}
+                }space-y-5 mt-4 lg:mt-0 lg:space-y-0 lg:space-x-10 xl:space-x-14 lg:flex lg:place-items-center`}
               >
                 <NavLink href="/capabilities" value="Capabilities" canActive={true} />
                 <NavLink
@@ -72,6 +72,7 @@ const NavBar = () => {
                   canActive={true}
                 />
                 <NavLink href="/project" value="Project" canActive={true} />
+                <NavLink href="/teams" value="Teams" canActive={true} />
                 <NavLink href="/about" value="About" canActive={true} />
               </div>
               <div
