@@ -29,7 +29,7 @@ const Home = () => {
               badge="ROV Under Water"
             />
           </div>
-          <div className="flex flex-col gap-6 sm:flex-row w-full sm:w-fit">
+          {/* <div className="flex flex-col gap-6 sm:flex-row w-full sm:w-fit">
             <ButtonLink value="3D Modeling" href="/quote" />
             <ButtonLink
               value="Learn More"
@@ -37,7 +37,7 @@ const Home = () => {
               style="light"
               href="/about"
             />
-          </div>
+          </div> */}
         </section>
         {/* Feature List */}
         <section className="grid grid-cols-1 gap-5 md:grid-cols-3 mb-16">
