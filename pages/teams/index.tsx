@@ -78,17 +78,17 @@ const Teams = () => {
         {
           name: 'Alex Supriyanto',
           division: 'Mechanical Engineering - Lead Mechanical Engineer',
-          imageSrc: '/images/team-1.webp',
+          imageSrc: '/images/member/mech_1.png',
         },
         {
           name: 'Budi Santoso',
           division: 'Mechanical Engineering - CAD Specialist',
-          imageSrc: '/images/team-2.webp',
+          imageSrc: '/images/member/mech_2.png',
         },
         {
           name: 'Candra Wijaya',
           division: 'Mechanical Engineering - Manufacturing Engineer',
-          imageSrc: '/images/team-3.webp',
+          imageSrc: '/images/member/mech_3.jpg',
         },
       ],
     },
@@ -106,17 +106,17 @@ const Teams = () => {
         {
           name: 'Dian Permana',
           division: 'Electrical Engineering - Lead Electrical Engineer',
-          imageSrc: '/images/team-4.webp',
+          imageSrc: '/images/member/elec_1.png',
         },
         {
           name: 'Eko Raharjo',
           division: 'Electrical Engineering - PCB & Hardware Specialist',
-          imageSrc: '/images/team-5.webp',
+          imageSrc: '/images/member/elec_2.jpg',
         },
         {
           name: 'Fajar Nugraha',
           division: 'Electrical Engineering - Power Systems Engineer',
-          imageSrc: '/images/team-6.webp',
+          imageSrc: '/images/member/elec_3.png',
         },
       ],
     },
@@ -133,17 +133,17 @@ const Teams = () => {
         {
           name: 'Gilang Ramadhan',
           division: 'Software Engineering - Lead Software Engineer',
-          imageSrc: '/images/team-1.webp',
+          imageSrc: '/images/member/if_2.png',
         },
         {
           name: 'Hendra Setiawan',
           division: 'Software Engineering - Frontend Developer',
-          imageSrc: '/images/team-2.webp',
+          imageSrc: '/images/member/if_1.jpg',
         },
         {
           name: 'Indra Kusuma',
           division: 'Software Engineering - Backend Engineer',
-          imageSrc: '/images/team-3.webp',
+          imageSrc: '/images/member/if_3.png',
         },
       ],
     },
@@ -158,21 +158,21 @@ const Teams = () => {
         badgeText: 'Foto Utama Divisi',
       },
       members: [
-        {
-          name: 'Joko Widodo',
-          division: 'Documentation - Head of Documentation',
-          imageSrc: '/images/team-4.webp',
-        },
-        {
-          name: 'Kharisma Putri',
-          division: 'Documentation - Photographer & Videographer',
-          imageSrc: '/images/team-5.webp',
-        },
-        {
-          name: 'Lestari Anggraini',
-          division: 'Documentation - Content & Media Specialist',
-          imageSrc: '/images/team-6.webp',
-        },
+        // {
+        //   name: 'Joko Widodo',
+        //   division: 'Documentation - Head of Documentation',
+        //   imageSrc: '/images/team-4.webp',
+        // },
+        // {
+        //   name: 'Kharisma Putri',
+        //   division: 'Documentation - Photographer & Videographer',
+        //   imageSrc: '/images/team-5.webp',
+        // },
+        // {
+        //   name: 'Lestari Anggraini',
+        //   division: 'Documentation - Content & Media Specialist',
+        //   imageSrc: '/images/team-6.webp',
+        // },
       ],
     },
   ]
@@ -187,7 +187,7 @@ const Teams = () => {
         >
           <PageSentence
             badge="OUR TEAMS"
-            title="Struktur Anggota Tim Berdasarkan Divisi"
+            title="Anggota Tim Tiap Divisi"
             description="Masing-masing divisi didukung oleh talenta berbakat yang berdedikasi tinggi di bidang Mechanical Engineering, Electrical Engineering, Software Engineering, dan Documentation."
           />
         </div>
