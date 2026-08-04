@@ -23,19 +23,19 @@ const Footer = () => {
           </div>
           {/* <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:gap-16 xl:gap-20">
             <div className="space-y-5">
-              <Text value="SERVICES" textStyle="FooterLinkGroupTitle" />
+              <Text value="CAPABILITIES" textStyle="FooterLinkGroupTitle" />
               <div className="space-y-[10px]">
                 <NavLink
                   value="Web Development"
-                  href="/service/detail"
+                  href="/capabilities/detail"
                 />
                 <NavLink
                   value="App Development"
-                  href="/service/detail"
+                  href="/capabilities/detail"
                 />
-                <NavLink value="UI Design" href="/service/detail" />
-                <NavLink value="Consultation" href="/service/detail" />
-                <NavLink value="Maintenance" href="/service/detail" />
+                <NavLink value="UI Design" href="/capabilities/detail" />
+                <NavLink value="Consultation" href="/capabilities/detail" />
+                <NavLink value="Maintenance" href="/capabilities/detail" />
                 <NavLink value="Pricing" href="/pricing" />
               </div>
             </div>

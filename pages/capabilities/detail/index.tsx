@@ -18,7 +18,7 @@ import {
 } from 'react-icons/fi'
 import randomString from 'utils/randomString'
 
-const ServiceDetail = () => {
+const CapabilitiesDetail = () => {
   interface Faq {
     title: string
     description: string
@@ -85,7 +85,7 @@ const ServiceDetail = () => {
     },
   ]
   return (
-    <PageTemplate title="Service Detail - Collosal">
+    <PageTemplate title="Capabilities Detail - Collosal">
       <section className="grid place-items-center">
         <div className="sm:w-10/12 md:w-8/12 lg:w-6/12 text-center" data-aos="zoom-in-up">
           <PageSentence
@@ -175,4 +175,4 @@ const ServiceDetail = () => {
   )
 }
 
-export default ServiceDetail
+export default CapabilitiesDetail

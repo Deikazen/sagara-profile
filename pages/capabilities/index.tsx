@@ -24,10 +24,10 @@ import { FaLaptop, FaWater } from "react-icons/fa";
 import { FaObjectUngroup } from "react-icons/fa6";
 import { PiFanBold } from "react-icons/pi";
 import { AiOutlineSafety } from "react-icons/ai";
-const Services = () => {
+const Capabilities = () => {
   return (
     <>
-      <PageTemplate title='Service - Collosal'>
+      <PageTemplate title='Capabilities - Collosal'>
         <section className="grid place-items-center" data-aos="zoom-in-up">
           <div className="text-center sm:w-10/12 md:w-8/12 lg:w-6/12">
             <PageSentence
@@ -70,7 +70,7 @@ const Services = () => {
                   icon={<GiRobotGrab />}
                 />
               </aside>
-              <TextArrowLink label="Hardware Specification" href="/service/detail" />
+              <TextArrowLink label="Hardware Specification" href="/capabilities/detail" />
             </div>
           </aside>
         </section>
@@ -101,7 +101,7 @@ const Services = () => {
                 description='Jalur komunikasi data latensi rendah untuk kontrol wahana yang responsif.'
                  />
               </aside>
-              <TextArrowLink label="Software Architecture" href="/service/detail" />
+              <TextArrowLink label="Software Architecture" href="/capabilities/detail" />
             </div>
           </aside>
           <aside className="w-full sm:w-10/12 md:w-8/12 lg:w-full" data-aos="fade-up-left">
@@ -141,7 +141,7 @@ const Services = () => {
                 <IconListItem icon={<GiMovementSensor />} value='Sensor Calibration' />
                 <IconListItem icon={<AiOutlineSafety />} value='Power Safety Systems' />
               </aside>
-              <TextArrowLink label="Safety Protocol" href="/service/detail" />
+              <TextArrowLink label="Safety Protocol" href="/capabilities/detail" />
             </div>
           </aside>
         </section>
@@ -150,4 +150,4 @@ const Services = () => {
   )
 }
 
-export default Services
+export default Capabilities
