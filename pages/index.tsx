@@ -1,18 +1,26 @@
-import ButtonLink from 'components/atoms/Button/ButtonLink'
-import LineDivider from 'components/atoms/LineDivider'
-import FeatureCard from 'components/molecules/Card/FeatureCard'
-import PageSentence from 'components/molecules/PageSentence'
-import PricingCard from 'components/molecules/Card/PricingCard'
-import ProjectCard from 'components/molecules/Card/ProjectCard'
-import SectionSentence from 'components/molecules/SectionSentence'
-import LogoList from 'components/organisms/LogoList'
-import TestimonialList from 'components/organisms/TestimonialList'
-import PageTemplate from 'components/templates/PageTemplate'
-import Image from 'next/image'
-import React from 'react'
-import { FiFigma, FiCode, FiBox } from 'react-icons/fi'
+import ButtonLink from "components/atoms/Button/ButtonLink";
+import LineDivider from "components/atoms/LineDivider";
+import FeatureCard from "components/molecules/Card/FeatureCard";
+import PageSentence from "components/molecules/PageSentence";
+import PricingCard from "components/molecules/Card/PricingCard";
+import ProjectCard from "components/molecules/Card/ProjectCard";
+import SectionSentence from "components/molecules/SectionSentence";
+import LogoList from "components/organisms/LogoList";
+import TestimonialList from "components/organisms/TestimonialList";
+import PageTemplate from "components/templates/PageTemplate";
+import Image from "next/image";
+import React from "react";
+import { FiFigma, FiCode, FiBox } from "react-icons/fi";
 import { RiAiGenerate3dFill } from "react-icons/ri";
 import { TbSubmarine } from "react-icons/tb";
+
+import Card from "@mui/material/Card";
+import CardActions from "@mui/material/CardActions";
+import CardContent from "@mui/material/CardContent";
+import CardMedia from "@mui/material/CardMedia";
+import Button from "@mui/material/Button";
+import Typography from "@mui/material/Typography";
+
 const Home = () => {
   return (
     <>
@@ -41,45 +49,74 @@ const Home = () => {
         </section>
         {/* Feature List */}
         <section className="grid grid-cols-1 gap-5 md:grid-cols-3 mb-16">
-          <div data-aos="fade-up">
-            <FeatureCard
+          <Card sx={{ maxWidth: 345, bgcolor: "#a3a3a3" }}>
+            <CardMedia
+              sx={{ height: 140 }}
+              image="/images/member/mech_1.png"
               title="Build / Design"
-              description="Designing 3D CAD frames, hydrodynamic hulls, and high-efficiency thruster layouts."
-              icon={<RiAiGenerate3dFill />}
             />
-          </div>
-          <div data-aos="fade-up">
-            <FeatureCard
+            <CardContent>
+              <Typography gutterBottom variant="h5" component="div">
+                Build / Design
+              </Typography>
+              <Typography variant="body2" color="text.secondary">
+                Designing 3D CAD frames, hydrodynamic hulls, and high-efficiency
+                thruster layouts.
+              </Typography>
+            </CardContent>
+          </Card>
+
+          <Card sx={{ maxWidth: 345, bgcolor: "#a3a3a3" }}>
+            <CardMedia
+              sx={{ height: 140 }}
+              image="/images/member/if_3.png"
               title="Develop"
-              description="Writing custom control software, sensor fusion logic, and computer vision processing."
-              icon={<FiCode />}
             />
-          </div>
-          <div data-aos="fade-up">
-            <FeatureCard
+            <CardContent>
+              <Typography gutterBottom variant="h5" component="div">
+                Develop
+              </Typography>
+              <Typography variant="body2" color="text.secondary">
+                Writing custom control software, sensor fusion logic, and
+                computer vision processing.
+              </Typography>
+            </CardContent>
+          </Card>
+
+          <Card sx={{ maxWidth: 345, bgcolor: "#a3a3a3" }}>
+            <CardMedia
+              sx={{ height: 140 }}
+              image="/images/dive_rov.jpg"
               title="Dive"
-              description="Conducting pool and subsea trials to test real-world buoyancy, maneuverability, and stability."
-              icon={<TbSubmarine />}
             />
-          </div>
+            <CardContent>
+              <Typography gutterBottom variant="h5" component="div">
+                Dive
+              </Typography>
+              <Typography variant="body2" color="text.secondary">
+                Conducting pool and subsea trials to test real-world buoyancy,
+                maneuverability, and stability.
+              </Typography>
+            </CardContent>
+          </Card>
         </section>
         {/* Logo List */}
         <LogoList />
         {/* How We Work */}
         <section className="grid grid-cols-1 gap-6 sm:gap-8 place-items-center lg:grid-cols-2">
-          <aside 
-  className="relative w-full h-[280px] sm:h-[350px] lg:h-[450px] flex items-center justify-center p-2 sm:p-4 overflow-hidden" 
-  data-aos="fade-right"
->
-  <Image
-    src="/images/rov-rbg-removebg-preview.png"
-    layout="fill"
-    objectFit="contain"
-    className="scale-110 sm:scale-105 lg:scale-100 transition-transform duration-300 drop-shadow-2xl"
-    alt="ROV Sagara"
-    priority
-  />
-</aside>
+          <aside
+            className="relative w-full h-[280px] sm:h-[350px] lg:h-[450px] flex items-center justify-center p-2 sm:p-4 overflow-hidden"
+            data-aos="fade-right"
+          >
+            <Image
+              src="/images/rov-rbg-removebg-preview.png"
+              layout="fill"
+              objectFit="contain"
+              className="scale-110 sm:scale-105 lg:scale-100 transition-transform duration-300 drop-shadow-2xl"
+              alt="ROV Sagara"
+              priority
+            />
+          </aside>
           <aside
             className="text-center sm:w-10/12 lg:text-left lg:w-full"
             data-aos="fade-left"
@@ -109,7 +146,7 @@ const Home = () => {
               />
             </div>
           </aside>
-          
+
           {/* BAGIAN GAMBAR YANG DIUBAH */}
           <aside
             className="w-full relative sm:w-8/12 lg:w-full h-[400px] lg:h-[500px]"
@@ -137,7 +174,7 @@ const Home = () => {
           </aside>
         </section>
         <LineDivider />
-        {/* Our Projects */} 
+        {/* Our Projects */}
         {/* <section className="flex flex-col gap-16 items-center">
           <div
             className="text-center sm:w-10/12 md:w-8/12 lg:w-6/12"
@@ -217,20 +254,19 @@ const Home = () => {
         </section> */}
         {/* Testimonial */}
         {/* <section className="flex flex-col gap-16 items-center"> */}
-          {/* <div className="text-center sm:w-10/12 md:w-8/12 lg:w-6/12" data-aos="zoom-in-up">
+        {/* <div className="text-center sm:w-10/12 md:w-8/12 lg:w-6/12" data-aos="zoom-in-up">
             <SectionSentence
               title="Help Us Grow: Share Your Feedback & Thoughts with Sagara ROV"
               badge="FEEDBACK & SUGGESTIONS"
             />
           </div> */}
-          {/* <div className="w-full" data-aos="fade-up">
+        {/* <div className="w-full" data-aos="fade-up">
             <TestimonialList />
           </div> */}
         {/* </section> */}
-
       </PageTemplate>
     </>
-  )
-}
+  );
+};
 
-export default Home
+export default Home;

@@ -14,7 +14,7 @@ const Document = () => {
           type="image/x-icon"
         />
       </Head>
-        <body>
+        <body className="bg-dark">
             <Main />
             <NextScript />
         </body>

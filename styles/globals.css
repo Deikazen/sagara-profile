@@ -21,6 +21,7 @@
   }
 }
 @layer components {
+
   .swiper {
     @apply px-4 sm:px-24 md:px-36 lg:px-64 xl:px-72 pb-24 !important;
   }

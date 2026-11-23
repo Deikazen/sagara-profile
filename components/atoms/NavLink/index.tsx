@@ -6,22 +6,31 @@ interface Props {
   href: string
   value: string
   canActive?: boolean
+  onClick?: () => void
+  isScrolled?: boolean
 }
-const NavLink = ({ href, value, canActive = false }: Props) => {
+const NavLink = ({ href, value, canActive = false, onClick, isScrolled = false }: Props) => {
   const router = useRouter()
   const isMobile = useMobileDeviceDetection()
+  const isActive = router.pathname === href && canActive
+
   return (
-      <Link href={href} passHref>
-        <p
-          className={`text-base text-white select-none hover:text-white ${
-            router.pathname == href && canActive
-              ? 'font-semibold'
-              : 'text-opacity-80'
-          } ${isMobile ? 'cursor-default' : 'cursor-pointer'}`}
-        >
-          {value}
-        </p>
-      </Link>
+    <Link href={href} passHref>
+      <p
+        onClick={onClick}
+        className={`select-none transition-all duration-200 py-1 font-medium ${
+          isScrolled
+            ? 'text-sm lg:text-base xl:text-lg'
+            : 'text-base lg:text-lg xl:text-xl'
+        } ${
+          isActive
+            ? 'text-white font-semibold'
+            : 'text-white/80 hover:text-white'
+        } ${isMobile ? 'cursor-default' : 'cursor-pointer'}`}
+      >
+        {value}
+      </p>
+    </Link>
   )
 }
 
